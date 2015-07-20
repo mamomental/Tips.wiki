@@ -11,7 +11,7 @@ sudo vi /etc/network/interfaces
     gateway 192.168.0.1 
     mtu 9014 
     dns-nameservers 168.126.63.1 
-    nameserver를 지정하지 않으면 apt-get 에서 에러가 발생한다. 
+    # nameserver를 지정하지 않으면 apt-get 에서 에러가 발생한다. 
   
 ```
 sudo /etc/init.d/networking restart
