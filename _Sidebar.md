@@ -1,2 +1,2 @@
-[Home]()
+[Home](/mamomental/Tips/wiki)
 - UBUNTU
