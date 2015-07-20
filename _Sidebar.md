@@ -1,2 +1,2 @@
 [Home](/mamomental/Tips/wiki)
-- UBUNTU
+- [UBUNTU](/mamomental/Tips/wiki/UBUNTU)
