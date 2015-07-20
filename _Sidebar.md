@@ -1,2 +1,2 @@
 [Home](/mamomental/Tips/wiki)
-- [UBUNTU](/mamomental/Tips/wiki/UBUNTU)
+- [Ubuntu](/mamomental/Tips/wiki/ubuntu)
