@@ -1,3 +1,3 @@
 [Home](/mamomental/Tips/wiki)
-* [Ubuntu](/mamomental/Tips/wiki/ubuntu)
-** [static ip](/mamomental/Tips/wiki/ubuntu_static_ip)
+1. [Ubuntu](/mamomental/Tips/wiki/ubuntu)  
+1.1. [static ip](/mamomental/Tips/wiki/ubuntu_static_ip)
