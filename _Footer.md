@@ -1,1 +1,1 @@
-| [Home](/mamomental/Tips/wiki) |
+| [Home](/mamomental/Tips/wiki) | [Ubuntu](/mamomental/Tips/wiki/ubuntu) |
