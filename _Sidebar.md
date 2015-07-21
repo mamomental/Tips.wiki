@@ -1,4 +1,4 @@
-[Home](/mamomental/Tips/wiki)  
-1. [Ubuntu](/mamomental/Tips/wiki/ubuntu)  
+[[Home]]
+1. [[Ubuntu]]
 1.1. [static ip](/mamomental/Tips/wiki/ubuntu_static_ip)  
-2. [Git](/mamomental/Tips/wiki/git)  
+2. [[Git]]
