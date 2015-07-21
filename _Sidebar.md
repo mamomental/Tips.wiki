@@ -3,4 +3,5 @@
     1.1. [[고정 IP 설정|ubuntu_static_ip]]  
     1.2. [[한글 비정상 출력시|ubuntu_hangul]]  
     1.3. [[부팅모드 시간 설정|ubuntu_grub]]  
+    1.3. [[하드디스크 추가|ubuntu_mount]]  
 2. [[Git]]
