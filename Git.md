@@ -1,7 +1,5 @@
 # git branch
 
-[[Git]]    
-
 브랜치 목록 확인
 ----
     git branch -a
@@ -28,3 +26,9 @@
 ----
     git push [remote] :[branch name]    
     git remote prune [remote]    #삭제후 리스트에 계속 보일 경우 clean up    
+
+
+# git branch
+commit 취소
+----
+    git reset HEAD^
