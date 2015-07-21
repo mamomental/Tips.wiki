@@ -28,7 +28,7 @@
     git remote prune [remote]    #삭제후 리스트에 계속 보일 경우 clean up    
 
 
-# git branch
+# git commit
 commit 취소
 ----
     git reset HEAD^
