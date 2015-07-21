@@ -1,5 +1,5 @@
 [[Home]]  
 1. [[우분투|Ubuntu]]  
     1.1. [[고정 IP 설정|ubuntu_static_ip]]  
-    1.2. [[한글 비정상 출력시|ubuntu_hangul]]
+    1.2. [[한글 비정상 출력시|ubuntu_hangul]]  
 2. [[Git]]
