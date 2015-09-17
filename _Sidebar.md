@@ -6,5 +6,5 @@
     1.5. [[하드디스크 추가|ubuntu_mount]]  
     1.6. [[삼바 설정|ubuntu_samba]]  
 3. [[윈도우|WINDOWS]]  
-4. [[Git]]
+4. [[Git]]  
 5. [[DOCKER]]
