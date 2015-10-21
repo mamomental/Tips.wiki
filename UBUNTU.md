@@ -6,3 +6,6 @@
 ### [[부팅모드 시간 설정|ubuntu_grub]]  
 ### [[하드디스크 추가|ubuntu_mount]]  
 ### [[삼바 설정|ubuntu_samba]]  
+
+
+zip -rX ../my.epub mimetype META-INF/ OEBPS/
